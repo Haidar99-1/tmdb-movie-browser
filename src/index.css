@@ -128,3 +128,25 @@
     @apply font-sans;
     }
 }
+
+/* TMDB Brand Theme — overrides shadcn defaults */
+:root {
+    --background: #0d253f;
+    --foreground: #ffffff;
+    --card: #032541;
+    --card-foreground: #ffffff;
+    --popover: #032541;
+    --popover-foreground: #ffffff;
+    --primary: #01b4e4;
+    --primary-foreground: #ffffff;
+    --secondary: #90cea1;
+    --secondary-foreground: #032541;
+    --muted: #0d253f;
+    --muted-foreground: rgba(255, 255, 255, 0.55);
+    --accent: #90cea1;
+    --accent-foreground: #032541;
+    --border: rgba(255, 255, 255, 0.1);
+    --input: rgba(255, 255, 255, 0.1);
+    --ring: #01b4e4;
+    --radius: 0.5rem;
+}

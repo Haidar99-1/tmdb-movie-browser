@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install 2>&1)",
+      "Bash(npm install tailwindcss @tailwindcss/vite 2>&1)",
+      "Bash(npx shadcn@latest init --defaults 2>&1)"
+    ]
+  }
+}
